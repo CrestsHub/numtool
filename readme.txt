@@ -1,0 +1,3 @@
+-> sadece linux terminalde çalışır. (wsl kullan)
+-> 'make' komutuyla önce numtool çalıştırılabilir dosyası oluşturulur
+-> './numtool <input> <output>' komutuyla çalıştırılıp çıktılar outputun ismiyle bir txt dosyasına kaydedilir

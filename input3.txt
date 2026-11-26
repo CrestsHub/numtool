@@ -1,0 +1,6 @@
+GCD 120 45; POW 3 5 100
+   # Ust satirda basit testler vardi, bu satir ise bir yorum satiri.
+PRIME 97; PRIME 100; PRIME 1
+PHI 36; CHECK 7 26
+CHECK 6 15; POW 2 1000000 1000000007
+   GCD 1000000007 15;
